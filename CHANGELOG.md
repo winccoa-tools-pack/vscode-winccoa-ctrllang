@@ -5,6 +5,32 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-09
+
+### Added
+
+- Add rebase-open-prs workflow (#43)
+
+### Changed
+
+- deps-dev(deps-dev): bump @humanfs/node from 0.16.7 to 0.16.8 (#98)
+- deps-dev(deps-dev): bump brace-expansion from 1.1.12 to 1.1.22 (#95)
+- deps-dev(deps-dev): bump fast-uri from 3.1.0 to 3.1.9 (#94)
+- deps-dev(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 (#90)
+- deps-dev(deps-dev): bump the testing group across 1 directory with 2 updates (#87)
+- deps-dev(deps-dev): bump qs from 6.15.0 to 6.17.1 (#88)
+- deps-dev(deps-dev): bump @types/node (#85)
+- bump fast-xml-parser from 5.5.9 to 5.12.1 (#83)
+- bump smol-toml and markdownlint-cli (#86)
+- deps-dev(deps-dev): bump globals from 17.4.0 to 17.15.0 (#84)
+- bump uuid and @azure/identity (#99)
+- bump linkify-it from 5.0.0 to 5.0.2 (#97)
+- deps-dev(deps-dev): bump typescript-eslint from 8.57.2 to 8.74.0 (#82)
+- align .github with the template (workflows, rulesets, settings) (#81)
+- use org changelog actions, drop local copies (#80)
+- refresh README badges/bug reporting (#68)
+- fix template text and broken relative links (#58)
+
 ## [2.0.7] - 2026-03-27
 
 ### Changed
